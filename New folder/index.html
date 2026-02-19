@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Auth</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container d-flex justify-content-center align-items-center vh-100">
+        <div class="auth-box">
+
+            <!-- Toggle Buttons -->
+            <div class="btn-group w-100 mb-4">
+                <button class="btn btn-light active" id="loginBtn">Login</button>
+                <button class="btn btn-light" id="signupBtn">Signup</button>
+            </div>
+
+            <!-- Forms Wrapper -->
+            <div class="form-wrapper">
+
+                <!-- Login -->
+                <form id="loginForm" class="form active-form">
+                    <h3 class="text-center mb-3 text-white">Login</h3>
+
+                    <input type="email" class="form-control mb-3" placeholder="Email">
+                    <input type="password" class="form-control mb-3" placeholder="Password">
+
+                    <button class="btn btn-primary w-100 mb-2">Login</button>
+
+                    <div class="text-center text-white my-2">OR</div>
+
+                    <button type="button" class="btn btn-danger w-100">
+                        <img src="https://img.icons8.com/color/16/000000/google-logo.png" />
+                        Continue with Google
+                    </button>
+                </form>
+
+                <!-- Signup -->
+                <form id="signupForm" class="form">
+                    <h3 class="text-center mb-3 text-white">Signup</h3>
+
+                    <input type="text" class="form-control mb-3" placeholder="Full Name">
+                    <input type="email" class="form-control mb-3" placeholder="Email">
+                    <input type="password" class="form-control mb-3" placeholder="Password">
+
+                    <button class="btn btn-success w-100 mb-2">Create Account</button>
+
+                    <div class="text-center text-white my-2">OR</div>
+
+                    <button type="button" class="btn btn-danger w-100">
+                        <img src="https://img.icons8.com/color/16/000000/google-logo.png" />
+                        Signup with Google
+                    </button>
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.Js"></script>
+</body>
+
+</html>

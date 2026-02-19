@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.auth-box {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    transition: 0.4s ease;
+}
+
+.form-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.form {
+    position: absolute;
+    width: 100%;
+    opacity: 0;
+    transform: translateX(100%);
+    transition: 0.5s ease;
+}
+
+.active-form {
+    opacity: 1;
+    transform: translateX(0);
+    position: relative;
+}
+
+input {
+    background: rgba(255, 255, 255, 0.8) !important;
+}
+
+button img {
+    margin-right: 8px;
+}
+
+.btn-group .btn.active {
+    background-color: white;
+    color: black;
+    font-weight: bold;
+}
